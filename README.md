@@ -130,7 +130,7 @@ Pod filtrami widoczne jest krótkie podsumowanie aktywnego widoku: liczba ogłos
 
 ## Obsługiwane miasta i dzielnice
 
-Scraper zawiera wbudowaną mapę `district_id` dla 12 polskich miast (1 grudnia 2026).
+Scraper zawiera wbudowaną mapę `district_id` dla 12 polskich miast (1 stycznia 2027).
 W GUI dzielnica wybierana jest z listy rozwijanej wypełnianej automatycznie po wpisaniu miasta.
 Dla miast bez filtrów dzielnic na OLX (Bydgoszcz, Lublin, Radom, Rzeszów, Toruń, Kielce, Opole, Olsztyn, Zielona Góra) scraper przeszukuje całe miasto.
 
@@ -144,9 +144,9 @@ Dla miast bez filtrów dzielnic na OLX (Bydgoszcz, Lublin, Radom, Rzeszów, Toru
 | Gdynia | `gdynia` | 22 |
 | Sopot | `sopot` | 3 |
 | Łódź | `lodz` | 5 |
-| Katowice | `katowice` | 22 |
+| Katowice | `katowice` | 20 |
 | Szczecin | `szczecin` | 17 |
-| Białystok | `bialystok` | 28 |
+| Białystok | `bialystok` | 26 |
 | Częstochowa | `czestochowa` | 17 |
 
 ### Przykłady district_id (Warszawa)
